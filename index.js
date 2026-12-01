@@ -13,8 +13,8 @@ app.get("/", (req, res) => {
   res.json({ message: "Api de indumentaria funcionando" })
 })
 
-app.use("/api/clothes", clothesRouter)
-app.use("/api/auth", authRouter)
+app.use("/api/products", clothesRouter)
+app.use("/auth", authRouter)
 
 const PORT = process.env.PORT || 3000
 

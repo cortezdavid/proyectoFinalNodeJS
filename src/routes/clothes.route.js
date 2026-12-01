@@ -7,7 +7,7 @@ const router = Router()
 router.get("/", getClothes)
 router.get("/:id", getClothing)
 
-router.post("/", verifyToken, postClothing)
+router.post("/create", verifyToken, postClothing)
 
 router.delete("/:id", verifyToken, removeClothingById)
 
