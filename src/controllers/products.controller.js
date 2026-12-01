@@ -1,4 +1,4 @@
-import { listClothes, findClothing, addClothing, removeClothing, updateClothing } from "../services/clothes.service.js";
+import { listClothes, findClothing, addClothing, removeClothing, updateClothing } from "../services/products.service.js";
 
 export const getClothes = async (req, res) => {
   try {

@@ -1,7 +1,7 @@
 import express from "express"
 import cors from "cors"
 
-import clothesRouter from "./src/routes/clothes.route.js"
+import clothesRouter from "./src/routes/products.route.js"
 import authRouter from "./src/routes/auth.route.js"
 
 const app = express()

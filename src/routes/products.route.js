@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { getClothes, getClothing, postClothing, removeClothingById, updateClothingById } from "../controllers/clothes.controller.js";
+import { getClothes, getClothing, postClothing, removeClothingById, updateClothingById } from "../controllers/products.controller.js";
 import { verifyToken } from "../middlewares/auth.middleware.js";
 
 const router = Router()

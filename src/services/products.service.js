@@ -1,4 +1,4 @@
-import { getAllClothes, getClothingById, createClothing, deleteClothing, updateClothingById } from "../models/clothes.model.js";
+import { getAllClothes, getClothingById, createClothing, deleteClothing, updateClothingById } from "../models/products.model.js";
 
 export const listClothes = async () => {
   return await getAllClothes()
